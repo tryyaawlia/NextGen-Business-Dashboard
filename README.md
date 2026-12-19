@@ -1,4 +1,4 @@
-# NextGen Business Dashboard — A26-CS009
+# NextGen Business Dashboard
 
 Dashboard interaktif untuk memantau indikator bisnis dan menganalisis data operasional NextGen. 
 
