@@ -37,4 +37,3 @@ python -m pip install -r requirements.txt
 python -m streamlit run dashboard.py
 ```
 
-Dashboard lokal biasanya dapat diakses di `http://localhost:8501`.
