@@ -1,0 +1,2 @@
+Dashboard lokal: http://localhost:8501
+Dashboard publik: 

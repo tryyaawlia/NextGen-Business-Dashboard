@@ -1,0 +1,16 @@
+# Python cache
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Virtual environment
+.venv/
+venv/
+
+# Environment variables
+.env
+.streamlit/secrets.toml
+
+# System files
+.DS_Store
+Thumbs.db
